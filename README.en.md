@@ -2,11 +2,11 @@
 
 [中文](README.md)
 
-Lingjiang Skill (`lingjiang-content`, version 0.9.0) is an agent skill for short-video creation, Soul Questions, and live-commerce operations.
+Lingjiang Skill (`lingjiang-content`, version 0.10.0) is an agent skill for short-video creation, Soul Questions, and live-commerce operations.
 
 ## Short video
 
-Compare angles, build an outline, and write, revise, or audit a single video when asked.
+Compare angles, build an outline, and write, revise, or audit a single video when asked. For full new videos, finish the body and ending before deriving the opening; combine audience, audiovisual retention, promise-fulfillment and commercial-goal checks. See the [content workflow](references/content-workflow.md).
 
 ## Soul Questions
 
